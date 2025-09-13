@@ -1,0 +1,15 @@
+[package]
+name = "Blockchain-based-Club-Management"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="0x9fedb4dc46512cad7bb7e425e33fb7a037ba1c56c6e8fe8bdf9bad8c9dbdfbfd"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
