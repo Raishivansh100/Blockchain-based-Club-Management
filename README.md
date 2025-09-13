@@ -58,3 +58,6 @@ We envision a future where:
 
 ### Long-term Vision
 Transform into a comprehensive **Web3 Community Platform** that serves as the infrastructure layer for all types of digital communities, from hobby groups to professional organizations, enabling a new era of decentralized social interaction and community governance.
+
+TRANSACTION ID:https://explorer.aptoslabs.com/txn/0x20d416cbff59b920c71052637442fce66fef00e15803081a2e4b9c564d1f09ab?network=devnet
+<img width="1914" height="1012" alt="image" src="https://github.com/user-attachments/assets/f7d4aa57-8adc-4ded-ae07-2507f61ae615" />
